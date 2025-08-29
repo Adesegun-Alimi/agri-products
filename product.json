@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Cocoa",
+    "image": "images/img 1.jpg",
+    "description": "Major cash crop for export in West Africa, especially Ghana and Ivory Coast.",
+    "profitability": "⭐⭐⭐⭐⭐",
+    "category": "Export"
+  },
+  {
+    "name": "Cassava",
+    "image": "images/img 2.jpg",
+    "description": "High demand for food and processing industries (garri, flour, ethanol).",
+    "profitability": "⭐⭐⭐⭐",
+    "category": "Food"
+  },
+  {
+    "name": "Maize",
+    "image": "images/img 3.jpg",
+    "description": "Staple food crop with strong local market demand across Africa.",
+    "profitability": "⭐⭐⭐",
+    "category": "Food"
+  },
+  {
+    "name": "Palm Oil",
+    "image": "images/img 4.jpg",
+    "description": "Highly profitable cash crop used in food and cosmetics industries.",
+    "profitability": "⭐⭐⭐⭐",
+    "category": "Cash"
+  }
+]
